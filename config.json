@@ -1,0 +1,28 @@
+{
+  "version": "3.0",
+  "updateTime": "2025-11-10",
+  "sites": [
+    {
+      "key": "资源线路",
+      "name": "资源线路",
+      "type": 1,
+      "api": "http://47.96.82.41:8/api.json",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "饭太硬",
+      "name": "饭太硬",
+      "type": 1,
+      "api": "http://www.饭太硬.com/tv",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ],
+  "parsers": [
+    {
+      "name": "高清解析通道",
+      "url": "https://parse.fast.com/engine?flag=1"
+    }
+  ]
+}
